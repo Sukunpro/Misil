@@ -1,0 +1,2 @@
+Bu klasordeki dosyalar MediaPipe projesindendir (Copyright The MediaPipe Authors, Apache License 2.0, bkz. LICENSE).
+yuz.tflite: BlazeFace short range, kisi.tflite: Selfie Segmenter.
